@@ -9,6 +9,8 @@
       @extend p;
       margin: 0;
       padding: 2em;
+      display: flex;
+      flex-direction: column;
       cite {
         font-style: normal;
         font-size: 0.8em;
