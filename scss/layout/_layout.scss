@@ -27,6 +27,7 @@
           ((100% - (var(--grid, 12) - 1) * #{$gutter}) / var(--grid, 12)) +
           (var(--span-defined) - 1) * #{$gutter}
       );
+    min-width: 0;
   }
 
   ///// to define a grid, use de .grid class and set the --grid-columns variable to the number of columns you want.
