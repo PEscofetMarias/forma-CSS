@@ -10,6 +10,10 @@
       color: contrast-color(contrast-color($color-background));
       background: contrast-color($color-background);
       border-radius: $border-radius-button;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.25em;
     }
 
     //// contrast-color() fallback (see _buttons.scss). The pill is drawn
