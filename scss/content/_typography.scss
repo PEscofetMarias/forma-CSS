@@ -61,6 +61,13 @@
         }
       }
     }
+    //// forcing font-families //////
+    .font-body {
+      font-family: $font-family;
+    }
+    .font-headings {
+      font-family: $font-family-headings;
+    }
     //// Accessibility (WCAG 1.4.1): links inside running text must be
     /// distinguishable by more than color.
     a {
