@@ -72,10 +72,19 @@
       }
       &[type="file"] {
         background: transparent;
-        border: none;
-        padding: 0;
+        border: 2px dashed $color-primary;
+        //padding: 0;
+        background-image: var($icon);
+        background-size: 1.5em auto;
+        background-repeat: no-repeat;
+        background-position: center right calc($gutter * 0.75);
+        #{$icon}: $icon-upload;
         &::file-selector-button {
           margin-bottom: 0;
+          //display: none;
+        }
+        &:focus {
+          border: 4px dashed $color-primary;
         }
       }
       &:is([type="search"], [type="time"], [type="date"], [list]) {
