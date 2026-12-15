@@ -7,7 +7,7 @@
     .flex-row {
       display: flex;
       flex-direction: row;
-      gap: calc($gutter * 0.5);
+      gap: round(up, $gutter * 0.5, 1px);
       flex-wrap: wrap;
     }
     .align-center {
@@ -21,15 +21,27 @@
       overflow: auto;
     }
     .xl {
-      font-size: calc(var(#{$css-var-prefix}font-size-base) * $scale-xl);
+      font-size: round(
+        up,
+        var(#{$css-var-prefix}font-size-base) * $scale-xl,
+        1px
+      );
     }
     .lg,
     .lead {
-      font-size: calc(var(#{$css-var-prefix}font-size-base) * $scale-lg);
+      font-size: round(
+        up,
+        var(#{$css-var-prefix}font-size-base) * $scale-lg,
+        1px
+      );
     }
     .sm,
     small {
-      font-size: calc(var(#{$css-var-prefix}font-size-base) * $scale-sm);
+      font-size: round(
+        up,
+        var(#{$css-var-prefix}font-size-base) * $scale-sm,
+        1px
+      );
     }
     strong {
       font-weight: bold;

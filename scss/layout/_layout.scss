@@ -8,7 +8,7 @@
   :is(body > header, body > main, body > footer, .main-container) {
     &.fluid {
       margin: 0;
-      padding: 0 calc($gutter * 0.5);
+      padding: 0 round(down, $gutter * 0.5, 1px);
     }
   }
 
@@ -22,10 +22,12 @@
   .responsive-column {
     --span-defined: var(--span, var(--grid, 12));
     flex: 0 0
-      calc(
+      round(
+        down,
         var(--span-defined) *
           ((100% - (var(--grid, 12) - 1) * #{$gutter}) / var(--grid, 12)) +
-          (var(--span-defined) - 1) * #{$gutter}
+          (var(--span-defined) - 1) * #{$gutter},
+        1px
       );
     min-width: 0;
   }
@@ -52,8 +54,8 @@
     }
     :is(body > header, body > main, body > footer, .main-container) {
       &:not(.fluid) {
-        margin: 0 calc($gutter * 0.5);
-        width: calc(100% - $gutter);
+        margin: 0 round(down, $gutter * 0.5, 1px);
+        width: round(down, 100% - $gutter, 1px);
       }
     }
   }
